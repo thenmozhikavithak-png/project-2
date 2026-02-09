@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+            <h1>CONTACT</h1>
+            <p>if you have any questions, feel free to reach out .<p>
+    </header>
+<main>
+    <form>
+    <div>
+        <label><span>*</span>Name :</label>
+        <input type="text" required placeholder="enter your name">
+        <label><span>*</span>mobile number :</label>
+        <input type="tel" required placeholder="90000xxxxx" pattern="\d{10}" title="enter 10 numbers">
+        <label><span>*</span>email :</label>
+        <input type="email" required placeholder="enter your mail" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="enter valid email address">
+     <div id="dt">
+        <label>select date :</label>
+        <input type="date">
+        <label>select time :</label>
+        <input type="time">
+    </div>
+        <label>website :</label>
+        <input type="url" placeholder="your website here">
+        <label>domain :</label>
+        <select >
+            <option>data analyst</option>
+            <option>web developer</option>
+            <option>tester</option>
+            <option>network engineer</option>
+            <option>cloud engineer</option>
+        </select>
+         <label>message :</label>
+        <textarea rows="5" placeholder="enter your message"></textarea>
+
+        <input type="submit" value="contact">
+
+    </div>
+        <footer id="icon">
+        <p>follow me on social media</p>
+        <ul>
+        <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+        <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+        <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+        </ul>
+    </footer>
+   
+    </form>
+</main>
+
+
+</body>
+</html>
